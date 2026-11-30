@@ -106,26 +106,26 @@ Ecosystem and link maintenance: **September 23, 2026**. Historical resources are
 
 ### Scroll
 
-* [OpenVM](https://github.com/openvm-org/openvm) ⭐ 400 | 🐛 32 | 🌐 Rust | 📅 2026-11-13 - Modular zkVM framework used by Scroll's prover.
+* [OpenVM](https://github.com/openvm-org/openvm) ⭐ 402 | 🐛 34 | 🌐 Rust | 📅 2026-11-13 - Modular zkVM framework used by Scroll's prover.
 * [Scroll zkVM Prover](https://github.com/scroll-tech/zkvm-prover) ⭐ 33 | 🐛 11 | 🌐 Rust | 📅 2026-09-28 - Guest programs and prover SDK for Scroll's OpenVM-based proving architecture.
 * [Scroll Documentation](https://docs.scroll.io/) - Developer guides and protocol documentation.
 
 ### Linea
 
-* [Lineth Monorepo](https://github.com/LFDT-Lineth/lineth-monorepo) ⭐ 127 | 🐛 211 | 🌐 Go | 📅 2026-11-28 - Source for the stack powering Linea, formerly the Linea Stack.
+* [Lineth Monorepo](https://github.com/LFDT-Lineth/lineth-monorepo) ⭐ 127 | 🐛 222 | 🌐 Go | 📅 2026-11-30 - Source for the stack powering Linea, formerly the Linea Stack.
 * [Linea Documentation](https://docs.linea.build/) - Developer and protocol documentation for the Linea zkEVM network and its underlying Lineth stack.
 
 ### Taiko
 
-* [Taiko Monorepo](https://github.com/taikoxyz/taiko-mono) ⭐ 4,545 | 🐛 58 | 🌐 Rust | 📅 2026-11-29 - Protocol contracts, clients, and supporting tools.
+* [Taiko Monorepo](https://github.com/taikoxyz/taiko-mono) ⭐ 4,545 | 🐛 54 | 🌐 Rust | 📅 2026-11-30 - Protocol contracts, clients, and supporting tools.
 * [Taiko Documentation](https://docs.taiko.xyz/) - Guides and protocol references for Taiko's Ethereum-equivalent based rollup.
 
 ### ZKsync
 
-* [ZKsync Lite](https://github.com/matter-labs/zksync) ⭐ 4,909 | 🐛 106 | 🌐 Rust | 📅 2026-11-19 - Historical, non-general-purpose ZK rollup, formerly ZKsync v1; upstream marks it as deprecated.
-* [ZKsync Era](https://github.com/matter-labs/zksync-era) ⭐ 3,231 | 🐛 152 | 🌐 Rust | 📅 2026-11-10 - Source for the EraVM-based ZKsync stack.
+* [ZKsync Lite](https://github.com/matter-labs/zksync) ⭐ 4,907 | 🐛 106 | 🌐 Rust | 📅 2026-11-19 - Historical, non-general-purpose ZK rollup, formerly ZKsync v1; upstream marks it as deprecated.
+* [ZKsync Era](https://github.com/matter-labs/zksync-era) ⭐ 3,230 | 🐛 152 | 🌐 Rust | 📅 2026-11-10 - Source for the EraVM-based ZKsync stack.
 * [Era Solidity Compiler](https://github.com/matter-labs/era-compiler-solidity) ⭐ 69 | 🐛 7 | 🌐 Rust | 📅 2026-11-06 - Solidity compiler targeting EraVM.
-* [ZKsync OS](https://github.com/matter-labs/zksync-os) ⭐ 41 | 🐛 36 | 🌐 Rust | 📅 2026-11-27 - State-transition implementation with RISC-V proving; see the [Developer Preview documentation](https://docs.zksync.io/zksync-network/zksync-os) for the EVM environment and network status.
+* [ZKsync OS](https://github.com/matter-labs/zksync-os) ⭐ 41 | 🐛 38 | 🌐 Rust | 📅 2026-11-30 - State-transition implementation with RISC-V proving; see the [Developer Preview documentation](https://docs.zksync.io/zksync-network/zksync-os) for the EVM environment and network status.
 * [ZKsync Documentation](https://docs.zksync.io/) - Documentation for ZKsync Era, ZK Stack, and ZKsync OS.
 * [EVM Bytecode Interpreter](https://docs.zksync.io/zksync-protocol/era-vm/evm-interpreter/overview) - EVM bytecode execution on EraVM; distinct from compiling Solidity to EraVM bytecode.
 * [ZKsync Era Network Details](https://docs.zksync.io/zksync-network/zksync-era/network-details) - Mainnet and Sepolia configuration, replacing the old Goerli faucet entry.
@@ -145,7 +145,7 @@ The former AppliedZKP / Privacy & Scaling Explorations repositories below now li
 
 ### Polygon Zero and Plonky
 
-* [Plonky3](https://github.com/Plonky3/Plonky3) ⭐ 868 | 🐛 46 | 🌐 Rust | 📅 2026-10-30 - Polynomial IOP toolkit for building proof systems; not a complete zkEVM.
+* [Plonky3](https://github.com/Plonky3/Plonky3) ⭐ 870 | 🐛 45 | 🌐 Rust | 📅 2026-10-30 - Polynomial IOP toolkit for building proof systems; not a complete zkEVM.
 * [Plonky2](https://github.com/0xPolygonZero/plonky2) ⚠️ Archived - Recursive proof library; upstream marks it as deprecated and recommends Plonky3.
 * [Polygon Zero zkEVM](https://github.com/0xPolygonZero/zk_evm) ⭐ 100 | 🐛 89 | 🌐 Rust | 📅 2025-05-02 - Libraries for proving Ethereum blocks using the Plonky2-based Type 1 zkEVM.
 
@@ -154,9 +154,9 @@ The former AppliedZKP / Privacy & Scaling Explorations repositories below now li
 These systems are relevant to ZK research but use their own virtual machines rather than implementing the EVM.
 
 * [Awesome Starknet](https://github.com/keep-starknet-strange/awesome-starknet) ⭐ 1,545 | 🐛 23 | 📅 2025-01-06 - Curated Starknet resources, libraries, and tools.
-* [Miden VM](https://github.com/0xMiden/miden-vm) ⭐ 781 | 🐛 180 | 🌐 Rust | 📅 2026-11-27 - STARK-based virtual machine, formerly hosted under `maticnetwork/miden`.
+* [Miden VM](https://github.com/0xMiden/miden-vm) ⭐ 781 | 🐛 184 | 🌐 Rust | 📅 2026-11-30 - STARK-based virtual machine, formerly hosted under `maticnetwork/miden`.
 * [Warp](https://github.com/NethermindEth/warp) ⚠️ Archived - Archived Solidity-to-Cairo compiler; historical research rather than a maintained integration path.
-* [Cairo VM](https://github.com/starkware-libs/cairo-vm) ⭐ 589 | 🐛 40 | 🌐 Rust | 📅 2026-11-26 - Rust implementation of the Cairo VM used in the Starknet ecosystem.
+* [Cairo VM](https://github.com/starkware-libs/cairo-vm) ⭐ 591 | 🐛 40 | 🌐 Rust | 📅 2026-11-30 - Rust implementation of the Cairo VM used in the Starknet ecosystem.
 
 ### Zero-Knowledge-Proofs
 
@@ -164,7 +164,7 @@ These systems are relevant to ZK research but use their own virtual machines rat
 
 ### Halo2
 
-* [Halo2 repo](https://github.com/zcash/halo2) ⭐ 943 | 🐛 282 | 🌐 Rust | 📅 2026-11-28
+* [Halo2 repo](https://github.com/zcash/halo2) ⭐ 944 | 🐛 281 | 🌐 Rust | 📅 2026-11-30
 * [PSE Halo2 Fork](https://github.com/privacy-ethereum/halo2) ⚠️ Archived - Archived fork used by the historical PSE / Scroll circuit work.
 * [Halo2 document](https://zcash.github.io/halo2/)
 
@@ -242,4 +242,4 @@ Please open an issue or pull request for broken links, project renames, archived
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
