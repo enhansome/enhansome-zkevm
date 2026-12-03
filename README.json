@@ -119,8 +119,8 @@
                 "id": 681656806,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T21:59:27Z",
-                "open_issues": 209,
+                "last_commit": "2026-12-03T02:47:41Z",
+                "open_issues": 211,
                 "owner": "LFDT-Lineth",
                 "repo": "lineth-monorepo",
                 "stars": 127,
@@ -157,7 +157,7 @@
                 "id": 518698474,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T14:09:40Z",
+                "last_commit": "2026-12-03T03:27:56Z",
                 "open_issues": 52,
                 "owner": "taikoxyz",
                 "repo": "taiko-mono",
@@ -196,7 +196,7 @@
                 "open_issues": 106,
                 "owner": "matter-labs",
                 "repo": "zksync",
-                "stars": 4907,
+                "stars": 4908,
                 "topics": [
                   "team-core"
                 ]
@@ -236,8 +236,8 @@
                 "id": 601961580,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T14:15:08Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-02T11:34:51Z",
+                "open_issues": 6,
                 "owner": "matter-labs",
                 "repo": "era-compiler-solidity",
                 "stars": 69,
@@ -490,8 +490,8 @@
                 "id": 404963106,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T18:08:07Z",
-                "open_issues": 183,
+                "last_commit": "2026-12-02T19:18:44Z",
+                "open_issues": 188,
                 "owner": "0xMiden",
                 "repo": "miden-vm",
                 "stars": 781,
@@ -547,7 +547,7 @@
                 "language": "Rust",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-30T11:17:26Z",
-                "open_issues": 40,
+                "open_issues": 41,
                 "owner": "starkware-libs",
                 "repo": "cairo-vm",
                 "stars": 591,
@@ -586,7 +586,7 @@
                 "open_issues": 0,
                 "owner": "matter-labs-archive",
                 "repo": "awesome-zero-knowledge-proofs",
-                "stars": 5844,
+                "stars": 5845,
                 "topics": [
                   "explaining-snarks",
                   "knowledge-proofs",
@@ -620,7 +620,7 @@
                 "open_issues": 282,
                 "owner": "zcash",
                 "repo": "halo2",
-                "stars": 944,
+                "stars": 945,
                 "topics": [
                   "cryptocurrency",
                   "cryptography",
@@ -1033,7 +1033,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:29:58.423Z",
+    "last_updated": "2026-12-03T03:41:26.700Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome zkEVM resources, libraries, tools and more",
